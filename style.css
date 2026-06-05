@@ -1,0 +1,131 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 99vw !important;
+    
+}
+
+img {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+}
+
+.box {
+    border: 5px solid green;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    background-color: rgb(2, 129, 2);
+    width: 97%;
+}
+
+h1 {
+    color: rgb(237, 10, 131);
+}
+
+.nav-2 {
+    display: flex;
+    gap: 50px;
+}
+
+.nav-2 a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+.nav-2 a:hover {
+    color: yellow;
+}
+
+button {
+    padding: 8px 16px;
+    cursor: pointer;
+    background-color: #1909fd;
+    border-radius: 10px;
+    color: azure;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    color: chartreuse;
+}
+
+.one {
+
+    background: linear-gradient(to right, lightgreen, white);
+    padding: 50px;
+    flex-direction: column;
+}
+.one h2{
+    width: 40px;
+    font-size: 250%;
+}
+
+
+.two {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+}
+
+.card {
+    background: #f2f2f2;
+    padding: 20px;
+    width: 25%;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.gallery{
+    text-align: center;
+    padding: 40px;
+}
+
+.images{
+    display: flex;
+    justify-content:center;
+    gap:20px;
+}
+.images img{
+    width: 30vw;
+    height:25vh ;
+    border-radius: 10px;
+}
+footer{
+    color:white;
+    background-color : green;
+padding: 20px;
+}
+
+ul{
+    line-height: 40px;
+}
+
+.hero{
+    display: flex;
+    align-items:center ;
+    justify-content: space-between;
+    flex-direction: row;
+}
+
+.info{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    
+}
+.logo{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
